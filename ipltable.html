@@ -1,0 +1,248 @@
+
+<!DOCTYPE html>
+<html>
+<head>
+    <title>IPL Points Table</title>
+
+    <style>
+        body {
+            font-family: Arial, sans-serif;
+            background: #eef2f8;
+            margin: 0;
+            padding: 30px;
+        }
+
+        h1 {
+            text-align: center;
+            color: #142b55;
+            font-size: 32px;
+        }
+
+        .container {
+            max-width: 1100px;
+            margin: auto;
+            background: white;
+            padding: 25px;
+            border-radius: 15px;
+            box-shadow: 0 4px 15px rgba(0,0,0,0.12);
+        }
+
+        .subtitle {
+            text-align: center;
+            color: #777;
+            margin-bottom: 25px;
+        }
+
+        table {
+            width: 100%;
+            border-collapse: collapse;
+            overflow: hidden;
+            border-radius: 10px;
+        }
+
+        thead {
+            background: #142b55;
+            color: white;
+        }
+
+        th {
+            padding: 16px 10px;
+            font-size: 14px;
+            text-transform: uppercase;
+        }
+
+        td {
+            padding: 15px 10px;
+            text-align: center;
+            border-bottom: 1px solid #e5e7eb;
+            color: #333;
+        }
+
+        tbody tr:nth-child(even) {
+            background: #f3f6fb;
+        }
+
+        tbody tr:hover {
+            background: #dce8ff;
+            transition: 0.3s;
+        }
+
+        .team {
+            text-align: left;
+            font-weight: bold;
+        }
+
+        .position {
+            font-weight: bold;
+            color: #142b55;
+        }
+
+        .points {
+            font-weight: bold;
+            color: #087443;
+        }
+
+        .qualified {
+            color: #087443;
+            font-weight: bold;
+        }
+
+        .footer {
+            text-align: center;
+            margin-top: 20px;
+            color: #777;
+            font-size: 13px;
+        }
+
+        @media screen and (max-width: 700px) {
+            body {
+                padding: 10px;
+            }
+
+            .container {
+                padding: 10px;
+                overflow-x: auto;
+            }
+
+            table {
+                min-width: 750px;
+            }
+        }
+    </style>
+</head>
+
+<body>
+
+<div class="container">
+
+    <h1>🏏 IPL POINTS TABLE 2026</h1>
+    <p class="subtitle">Indian Premier League | Team Standings</p>
+
+    <table>
+
+        <thead>
+            <tr>
+                <th>Pos</th>
+                <th>Team</th>
+                <th>Played</th>
+                <th>Won</th>
+                <th>Lost</th>
+                <th>NRR</th>
+                <th>Points</th>
+            </tr>
+        </thead>
+
+        <tbody>
+
+            <tr>
+                <td class="position">1</td>
+                <td class="team">🟡 Chennai Super Kings</td>
+                <td>14</td>
+                <td>10</td>
+                <td>4</td>
+                <td>+1.25</td>
+                <td class="points">20</td>
+            </tr>
+
+            <tr>
+                <td class="position">2</td>
+                <td class="team">🔵 Mumbai Indians</td>
+                <td>14</td>
+                <td>9</td>
+                <td>5</td>
+                <td>+0.85</td>
+                <td class="points">18</td>
+            </tr>
+
+            <tr>
+                <td class="position">3</td>
+                <td class="team">🔴 Royal Challengers Bengaluru</td>
+                <td>14</td>
+                <td>9</td>
+                <td>5</td>
+                <td>+0.65</td>
+                <td class="points">18</td>
+            </tr>
+
+            <tr>
+                <td class="position">4</td>
+                <td class="team">🟣 Kolkata Knight Riders</td>
+                <td>14</td>
+                <td>8</td>
+                <td>6</td>
+                <td>+0.45</td>
+                <td class="points">16</td>
+            </tr>
+
+            <tr>
+                <td>5</td>
+                <td class="team">💗 Rajasthan Royals</td>
+                <td>14</td>
+                <td>7</td>
+                <td>7</td>
+                <td>+0.20</td>
+                <td>14</td>
+            </tr>
+
+            <tr>
+                <td>6</td>
+                <td class="team">🔵 Delhi Capitals</td>
+                <td>14</td>
+                <td>6</td>
+                <td>8</td>
+                <td>-0.15</td>
+                <td>12</td>
+            </tr>
+
+            <tr>
+                <td>7</td>
+                <td class="team">🟠 Sunrisers Hyderabad</td>
+                <td>14</td>
+                <td>6</td>
+                <td>8</td>
+                <td>-0.35</td>
+                <td>12</td>
+            </tr>
+
+            <tr>
+                <td>8</td>
+                <td class="team">🔴 Punjab Kings</td>
+                <td>14</td>
+                <td>5</td>
+                <td>9</td>
+                <td>-0.55</td>
+                <td>10</td>
+            </tr>
+
+            <tr>
+                <td>9</td>
+                <td class="team">🔵 Gujarat Titans</td>
+                <td>14</td>
+                <td>5</td>
+                <td>9</td>
+                <td>-0.75</td>
+                <td>10</td>
+            </tr>
+
+            <tr>
+                <td>10</td>
+                <td class="team">🔵 Lucknow Super Giants</td>
+                <td>14</td>
+                <td>5</td>
+                <td>9</td>
+                <td>-1.10</td>
+                <td>10</td>
+            </tr>
+
+        </tbody>
+
+    </table>
+
+    <div class="footer">
+        IPL 2026 | Sample Points Table
+    </div>
+
+</div>
+
+</body>
+</html>

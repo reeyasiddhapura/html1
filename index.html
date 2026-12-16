@@ -1,0 +1,276 @@
+
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+<title>Happy Birthday Bhumika 🎀</title>
+
+<link href="https://fonts.googleapis.com/css2?family=Pacifico&family=Poppins:wght@300;400;600;700&display=swap" rel="stylesheet">
+
+<style>
+* {
+    margin: 0;
+    padding: 0;
+    box-sizing: border-box;
+}
+
+body {
+    font-family: 'Poppins', sans-serif;
+    min-height: 100vh;
+    overflow-x: hidden;
+    background: linear-gradient(135deg, #ffd6e7, #e6d5ff, #ffcce0);
+    color: #713b75;
+    text-align: center;
+}
+
+.container {
+    min-height: 100vh;
+    display: flex;
+    flex-direction: column;
+    justify-content: center;
+    align-items: center;
+    padding: 30px 15px;
+    position: relative;
+    z-index: 2;
+}
+
+.tag {
+    background: white;
+    padding: 10px 25px;
+    border-radius: 30px;
+    font-size: 14px;
+    color: #d64b91;
+    box-shadow: 0 5px 20px #d88ab755;
+}
+
+h1 {
+    font-family: 'Pacifico', cursive;
+    font-size: clamp(38px, 8vw, 65px);
+    margin-top: 25px;
+    color: #d94c94;
+    text-shadow: 3px 4px 8px #ffffff;
+}
+
+.name {
+    font-size: clamp(40px, 9vw, 75px);
+    font-weight: 700;
+    color: #8746bd;
+    margin: 5px 0 15px;
+}
+
+.subtitle {
+    font-size: 17px;
+    max-width: 550px;
+    line-height: 1.8;
+    margin-bottom: 25px;
+}
+
+.cake {
+    font-size: 100px;
+    animation: bounce 2s infinite;
+    margin: 10px;
+}
+
+@keyframes bounce {
+    0%, 100% { transform: translateY(0); }
+    50% { transform: translateY(-15px); }
+}
+
+.card {
+    background: #ffffffa8;
+    backdrop-filter: blur(12px);
+    padding: 30px;
+    border-radius: 25px;
+    max-width: 550px;
+    width: 100%;
+    box-shadow: 0 10px 35px #b36caa35;
+    border: 2px solid white;
+}
+
+.card h2 {
+    font-family: 'Pacifico', cursive;
+    color: #d94c94;
+    font-size: 27px;
+    margin-bottom: 15px;
+}
+
+.card p {
+    line-height: 1.9;
+    font-size: 15px;
+}
+
+button {
+    background: linear-gradient(45deg, #e94d9b, #a65be0);
+    border: none;
+    color: white;
+    padding: 15px 32px;
+    border-radius: 30px;
+    font-size: 16px;
+    font-weight: 600;
+    cursor: pointer;
+    margin-top: 25px;
+    box-shadow: 0 6px 20px #d65aa755;
+    transition: 0.3s;
+}
+
+button:hover {
+    transform: scale(1.08);
+}
+
+#surprise {
+    display: none;
+    margin-top: 25px;
+    animation: appear 1s ease;
+}
+
+#surprise h2 {
+    font-family: 'Pacifico', cursive;
+    color: #d94c94;
+    font-size: 30px;
+}
+
+#surprise p {
+    margin-top: 12px;
+}
+
+@keyframes appear {
+    from { opacity: 0; transform: translateY(20px); }
+    to { opacity: 1; transform: translateY(0); }
+}
+
+.heart {
+    position: fixed;
+    bottom: -30px;
+    font-size: 22px;
+    animation: float 7s linear infinite;
+    pointer-events: none;
+    z-index: 1;
+}
+
+@keyframes float {
+    to {
+        transform: translateY(-110vh) rotate(360deg);
+        opacity: 0;
+    }
+}
+
+footer {
+    margin-top: 30px;
+    font-size: 13px;
+    color: #a04d91;
+}
+
+</style>
+</head>
+
+<body>
+
+<div class="container">
+
+    <div class="tag">🎀 A SPECIAL DAY FOR A SPECIAL PERSON 🎀</div>
+
+    <h1>Happy Birthday</h1>
+
+    <div class="name">Bhumika 💗</div>
+
+    <p class="subtitle">
+        Today is all about you! A beautiful soul deserves
+        the most beautiful day. Keep smiling and shining always! ✨
+    </p>
+
+    <div class="cake">🎂</div>
+
+    <div class="card">
+
+        <h2>Dear Bhumika 💕</h2>
+
+        <p>
+            May your birthday be filled with endless happiness,
+            beautiful memories, laughter and lots of love.
+            May all your dreams come true and may you always
+            have a reason to smile.
+            <br><br>
+            You deserve all the happiness in the world!
+            Never stop being the amazing person you are. 🌷
+        </p>
+
+        <button onclick="showSurprise()">
+            🎁 Open Your Surprise
+        </button>
+
+        <div id="surprise">
+            <h2>Surpriseee!! 🎉</h2>
+            <p>
+                You are one of a kind, Bhumika! 💖
+                <br>
+                Sending you hugs, love and lots of blessings.
+                <br><br>
+                Stay happy, stay gorgeous and keep shining! 🌟
+                <br><br>
+                Once again, HAPPY BIRTHDAY!! 🥳💗
+            </p>
+        </div>
+
+    </div>
+
+    <footer>
+        Made with endless love 💗 Just for Bhumika
+    </footer>
+
+</div>
+
+<script>
+
+function showSurprise() {
+    document.getElementById("surprise").style.display = "block";
+
+    for(let i = 0; i < 80; i++) {
+        let confetti = document.createElement("div");
+
+        confetti.innerHTML = ["🎉","💖","✨","🎊","💕"][
+            Math.floor(Math.random() * 5)
+        ];
+
+        confetti.style.position = "fixed";
+        confetti.style.left = Math.random() * 100 + "vw";
+        confetti.style.top = "-30px";
+        confetti.style.fontSize = "25px";
+        confetti.style.zIndex = "10";
+        confetti.style.pointerEvents = "none";
+
+        document.body.appendChild(confetti);
+
+        confetti.animate([
+            { transform: "translateY(0) rotate(0deg)", opacity: 1 },
+            { transform: "translateY(100vh) rotate(720deg)", opacity: 0 }
+        ], {
+            duration: 3000 + Math.random() * 2000
+        });
+
+        setTimeout(() => confetti.remove(), 5500);
+    }
+}
+
+// Floating hearts
+function createHeart() {
+    let heart = document.createElement("div");
+    heart.className = "heart";
+    heart.innerHTML = ["💗","💕","💖","🌸","✨"][
+        Math.floor(Math.random() * 5)
+    ];
+
+    heart.style.left = Math.random() * 100 + "vw";
+    heart.style.animationDuration = (5 + Math.random() * 5) + "s";
+
+    document.body.appendChild(heart);
+
+    setTimeout(() => heart.remove(), 10000);
+}
+
+setInterval(createHeart, 500);
+
+</script>
+
+</body>
+</html>
